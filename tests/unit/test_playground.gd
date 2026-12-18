@@ -16,14 +16,13 @@ func test_get_live_neighbours():
 		Cell.new(1), Cell.new(0), Cell.new(1),
 		Cell.new(1), Cell.new(1) ,Cell.new(1)]
 	
-	calcGrid.x = 3
-	calcGrid.y = 3
+	calcGrid = CalcGrid.new(3,3)
 	calcGrid.cells = test_cells
 
-	var live_neighbours = calcGrid.getLiveNeighbours(1, 1)
+	var live_neighbours = calcGrid.get_live_neighbours(1, 1)
 
 	assert_eq(live_neighbours,8,"there are 8 live neighbours for the cell at (1, 1)")
 
-	live_neighbours = calcGrid.getLiveNeighbours(0, 0)
+	live_neighbours = calcGrid.get_live_neighbours(0, 0)
 
 	assert_eq(live_neighbours,2,"there are 2 live neighbours for the cell at (0, 0)")

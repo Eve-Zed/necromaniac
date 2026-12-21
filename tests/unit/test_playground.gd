@@ -1,13 +1,13 @@
 extends GutTest
 
-const PlaygroundScript = preload("res://playground/playground.gd")
-var playground
+const SimulationScript = preload("res://poc/simulation.gd")
+var simulation
 
-const CalcGridScript = preload("res://playground/calc_grid.gd")
+const CalcGridScript = preload("res://poc/calc_grid.gd")
 var calcGrid
 
 func before_each():
-	playground = autofree(PlaygroundScript.new())
+	simulation = autofree(SimulationScript.new())
 	calcGrid = autofree(CalcGridScript.new())
 
 func test_get_live_neighbours():

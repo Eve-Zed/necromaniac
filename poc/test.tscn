@@ -1,10 +1,10 @@
 [gd_scene format=3 uid="uid://cs4y738ja2270"]
 
-[ext_resource type="Script" uid="uid://cfgkw4ng2dkos" path="res://playground/playground.gd" id="1_8nekb"]
-[ext_resource type="Texture2D" uid="uid://bwva27tigj7gm" path="res://assets/spritesheets/test_spritesheet.png" id="1_w7ife"]
+[ext_resource type="Script" uid="uid://cfgkw4ng2dkos" path="res://poc/simulation.gd" id="1_km2w2"]
+[ext_resource type="Texture2D" uid="uid://bwva27tigj7gm" path="res://assets/spritesheets/test_spritesheet.png" id="2_ulyu1"]
 
 [sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_8nekb"]
-texture = ExtResource("1_w7ife")
+texture = ExtResource("2_ulyu1")
 0:0/0 = 0
 1:0/0 = 0
 0:1/0 = 0
@@ -15,7 +15,7 @@ texture = ExtResource("1_w7ife")
 sources/0 = SubResource("TileSetAtlasSource_8nekb")
 
 [node name="Node2D" type="Node2D" unique_id=1231374118]
-script = ExtResource("1_8nekb")
+script = ExtResource("1_km2w2")
 x = 72
 y = 41
 

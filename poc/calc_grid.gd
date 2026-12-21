@@ -13,7 +13,7 @@ func _init(_x: int = 1, _y: int = 1, _cells: Array[Cell] = []) -> void:
 	y = _y
 
 	if _cells.is_empty():
-		for i in range(0,x*y):
+		for i in range(0, x * y):
 			if i%2 == 0:
 				cells.append(Cell.new())
 			else:
@@ -46,10 +46,8 @@ func _precalculate_neighbours():
 
 					pos += 1
 
-func get_live_neighbours(_x: int, _y: int) -> int:
+func get_live_neighbours(index: int) -> int:
 	var liveNeighbours := 0
-
-	var index := _x * y + _y
 	var pos := index * 8
 
 	for offset in range(8):
